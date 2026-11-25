@@ -1,0 +1,15 @@
+.env
+.env.*
+*.pem
+*.key
+*.pfx
+*.sqlite*
+*.wwm
+__pycache__/
+*.pyc
+private/
+raw-survey/
+auth.json
+*登录.txt
+*密钥*
+*评阅编号对照*

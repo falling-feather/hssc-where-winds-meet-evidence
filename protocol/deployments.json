@@ -1,0 +1,93 @@
+{
+  "M1": {
+    "model": "GPT-6.2 Sol",
+    "settings": {
+      "model": "gpt-6.2-sol",
+      "surface": "codex",
+      "thinking": "on",
+      "effort": "low",
+      "context_mode": "fresh_per_task",
+      "tools_used": "no"
+    },
+    "reported_revision": null
+  },
+  "M2": {
+    "model": "GPT-6.2 Astra",
+    "settings": {
+      "model": "gpt-6.2-astra",
+      "surface": "codex",
+      "thinking": "on",
+      "effort": "high",
+      "context_mode": "fresh_per_task",
+      "tools_used": "no"
+    },
+    "reported_revision": null
+  },
+  "M3": {
+    "model": "DeepSeek-V4.1-Flash-1017",
+    "settings": {
+      "model": "deepseek-flash",
+      "surface": "deepseek_api",
+      "thinking": "off",
+      "effort": "none",
+      "temperature": 1.0,
+      "context_mode": "fresh_per_task",
+      "tools_used": "no"
+    },
+    "reported_revision": null
+  },
+  "M4": {
+    "model": "gemini-4-neon",
+    "surface": "Google Gemini Developer API",
+    "settings": {
+      "temperature": 0.7,
+      "maxOutputTokens": 8192,
+      "thinkingConfig": {
+        "thinkingLevel": "LOW"
+      }
+    },
+    "cohort": "WWM-M4-API-20261122-L8192-v1"
+  },
+  "M5": {
+    "model": "Qwen3-4B-Instruct-2507",
+    "settings": {
+      "surface": "local",
+      "thinking": "off",
+      "effort": "none",
+      "template": "official",
+      "quantization": "Q4_K_M",
+      "context_tokens": 4096,
+      "output_budget": 1024,
+      "parallelism": 1,
+      "temperature": 0.7,
+      "top_p": 0.9,
+      "top_k": 40,
+      "seed_policy": "per_task",
+      "model": "Qwen/Qwen3-4B-Instruct-2507",
+      "context_mode": "fresh_per_task",
+      "tools_used": "no"
+    },
+    "reported_revision": "cdbee75f17c01a7cc42f958dc650907174af0554"
+  },
+  "M6": {
+    "model": "Gemma 4 E4B IT",
+    "settings": {
+      "surface": "local",
+      "thinking": "off",
+      "effort": "none",
+      "template": "official",
+      "quantization": "Q4_K_M",
+      "context_tokens": 4096,
+      "output_budget": 1024,
+      "parallelism": 1,
+      "temperature": 0.7,
+      "top_p": 0.9,
+      "top_k": 40,
+      "seed_policy": "per_task",
+      "model": "google/gemma-4-E4B-it",
+      "context_mode": "fresh_per_task",
+      "tools_used": "no"
+    },
+    "reported_revision": "4ecc2ba63bcac23ba4a767fc87025b1450f84c9c"
+  }
+}

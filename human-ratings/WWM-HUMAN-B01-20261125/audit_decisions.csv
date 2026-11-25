@@ -1,0 +1,14 @@
+﻿observation,reviewer,item,category,included_in_conservative_numeric
+R02-001,R02,T6334748,rapid_block_sensitivity,0
+R02-002,R02,T1676883,rapid_block_sensitivity,0
+R02-003,R02,T2553307,rapid_block_sensitivity,0
+R02-004,R02,T2392222,rapid_block_sensitivity,0
+R02-005,R02,T6040850,rapid_block_sensitivity,0
+R02-006,R02,T6928156,rapid_block_sensitivity,0
+R02-007,R02,T8367530,rapid_block_sensitivity,0
+R02-008,R02,T2939469,rapid_block_sensitivity,0
+R02-009,R02,T7604723,rapid_block_sensitivity,0
+R02-010,R02,T8661307,rapid_block_sensitivity,0
+R11-010,R11,T3528249,NA_valid_non_numeric,0
+R16-004,R16,T2295254,NA_valid_non_numeric,0
+R17-006,R17,T1137121,reported_lookup_sensitivity,1

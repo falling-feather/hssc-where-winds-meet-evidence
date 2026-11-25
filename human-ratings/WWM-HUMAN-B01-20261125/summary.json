@@ -1,0 +1,60 @@
+{
+  "batch": "WWM-HUMAN-B01-20261125",
+  "cutoff": "2026-11-25T22:27:49.101489+08:00",
+  "online_saved": 261,
+  "online_sealed": 230,
+  "offline_progress": 35,
+  "offline_sealed": 0,
+  "received_observations": 296,
+  "unique_candidates_received": 243,
+  "reviewer_records": 17,
+  "hard_exclusions": 0,
+  "NA": 2,
+  "rapid_screen_count": 10,
+  "self_reported_lookup": 1,
+  "B_observed": 0,
+  "sealed_numeric_conservative": 219,
+  "all_numeric": {
+    "n": 294,
+    "candidate_count": 243,
+    "reviewer_records": 17,
+    "source_count": 76,
+    "mean_H": 4.166667
+  },
+  "conservative_numeric": {
+    "n": 284,
+    "candidate_count": 238,
+    "reviewer_records": 16,
+    "source_count": 76,
+    "mean_H": 4.144366
+  },
+  "conservative_without_lookup": {
+    "n": 283,
+    "candidate_count": 237,
+    "reviewer_records": 16,
+    "source_count": 76,
+    "mean_H": 4.155477
+  },
+  "conservative_sealed_only": {
+    "n": 219,
+    "candidate_count": 205,
+    "reviewer_records": 12,
+    "source_count": 72,
+    "mean_H": 4.09589
+  },
+  "online_core_slots_saved": 206,
+  "online_core_slots_sealed": 180,
+  "online_core_slots_planned": 250,
+  "cross_source_candidate_overlap": 33,
+  "declared_cross_source_reviewer_overlap": 0,
+  "personal_repeat_records": 0,
+  "graded_after_criteria": 0,
+  "max_conservative_by_one_reviewer": 90,
+  "previously_excluded_scores_already_absent": 5,
+  "exit_rule": {
+    "unit": "saved H observations",
+    "threshold": 250,
+    "conservative_numeric_reaches_threshold": true
+  },
+  "timing_rule": "Post-collection screen. Within the same H seal and reviewer, 10 successive, distinct source passages, no written reasons, first-to-last stored H timestamp <=20 seconds. Time of last save is not reading time. Score direction is not a criterion."
+}

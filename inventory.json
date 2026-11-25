@@ -1,0 +1,37 @@
+{
+  "generation": {
+    "screened_sources": 100,
+    "eligible_sources": 79,
+    "criteria": 237,
+    "main_translations": 8532,
+    "full_glossary_controls": 66,
+    "first_draw_candidates": 2844,
+    "historical_paired_opus": 2843,
+    "applicable_paired_opus": 2370
+  },
+  "literature": {
+    "canonical_records": 142,
+    "current_manuscript_library": 22,
+    "local_PDFs": 11,
+    "source_counts_before_dedup": {
+      "HSSC-current": 22,
+      "October-project": 111,
+      "Wuxia-localisation": 67,
+      "Model-evaluation": 16,
+      "July-project": 92,
+      "Thesis-project": 95,
+      "July-Zotero-import": 25,
+      "Zotero-topic": 92
+    },
+    "archived_PDFs": 23,
+    "publisher_open_PDFs": 12,
+    "current_library_with_exact_PDF": 12
+  },
+  "human_batches": [
+    {
+      "id": "WWM-HUMAN-B01-20261125",
+      "summary": "human-ratings/WWM-HUMAN-B01-20261125/summary.json",
+      "status": "H_closeout_B_pending"
+    }
+  ]
+}
