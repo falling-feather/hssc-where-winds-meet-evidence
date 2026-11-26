@@ -9,6 +9,7 @@
 | 核对实机证据和中文来源 | [N100 原始图片与机器可读包](corpus/N100-source-package.zip) · [原始工作表](corpus/N100-source-workbook.xlsx) · [逐条来源及证据分层](corpus/sources.csv) |
 | 复查模型到底收到了什么 | [1,433 个冻结任务](protocol/translation_prompts.jsonl.gz) · [六席配置](protocol/deployments.json) · [237 项核查准则](protocol/criteria.csv) · [裁判双轨量表](protocol/judge_rubrics.json) |
 | 取生成译文与已有机器评分 | [8,598 条主实验及对照译文](generation/translations.jsonl.gz) · [首轮候选索引](generation/first_draw_index.csv) · [有文字版本标记的 Opus 评分](evaluation/opus_historical.jsonl.gz) |
+| 对照 Kimi 和智谱对同一译文的判断 | [474 份译文的双轨评分、原始答复与引文复核表](evaluation/WWM-PANEL474-20261126-v1.zip) |
 | 取人工评分 | [保守数字分析集](human-ratings/WWM-HUMAN-B01-20261125/conservative_numeric.csv) · [完整去标识化观察](human-ratings/WWM-HUMAN-B01-20261125/all_observations.csv) · [质控决定](human-ratings/WWM-HUMAN-B01-20261125/audit_decisions.csv) |
 | 查算题、门禁、句法和混合模型的分母 | [工程与统计表](evaluation/engineering) · [总体清单](inventory.json) |
 | 阅读本批采集前的论文 | [英文 v3.1](manuscript/2026-11-22-v3.1-en.pdf) · [中文对照 v3.1](manuscript/2026-11-22-v3.1-zh.pdf) |
@@ -16,6 +17,8 @@
 ## 连接数据
 
 人工表的 `observation` 标识一次判断，`candidate` 标识一个首轮生成候选。不同评阅人可以对同一个候选作答。用 `candidate` 查首轮索引取得 `seat` 和 `task`，以二者共同定位生成译文；用 `source` 取原中文、题族和场景。同一中文同一条件下的三轮采样在生成表中另有 `replicate`。
+
+Kimi、智谱的同文评测包内有冻结方案、匿名候选和验收摘要。两张评分表按 `盲号` 和 `轨道` 配对，`内部对照.csv` 将盲号接回首轮候选。每席的逐字引文待核表并列给出裁判引文和对应的候选英文。
 
 六个生成席当前共有 8,532 份主实验译文及 66 份全表术语对照。M4 使用 Google 官方 Gemini API 重跑结果。历史 Opus 表保留原被评英文，`applicable_to_current_text=1` 的 2,370 条才可直接连接到本版同文译文。M4 网页历史译文的评分限于该行的旧英文。
 
