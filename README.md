@@ -5,14 +5,16 @@
 | 需要的材料 | 入口 |
 |---|---|
 | 查一篇文献、DOI、出版页或已有 PDF | [文献目录](literature/catalog.csv) · [BibTeX 总库](literature/references.bib) · [全文来源](literature/fulltext_manifest.csv) |
-| 取当前 HSSC 文献库 | [当前 22 条题录](literature/current_hssc.bib) · [引用登记](literature/current_register.tsv) |
+| 取当前 HSSC 文献库 | [当前 23 条题录](literature/current_hssc.bib) · [引用登记](literature/current_register.tsv) |
 | 核对实机证据和中文来源 | [N100 原始图片与机器可读包](corpus/N100-source-package.zip) · [原始工作表](corpus/N100-source-workbook.xlsx) · [逐条来源及证据分层](corpus/sources.csv) |
 | 复查模型到底收到了什么 | [1,433 个冻结任务](protocol/translation_prompts.jsonl.gz) · [六席配置](protocol/deployments.json) · [237 项核查准则](protocol/criteria.csv) · [裁判双轨量表](protocol/judge_rubrics.json) |
 | 取生成译文与已有机器评分 | [8,598 条主实验及对照译文](generation/translations.jsonl.gz) · [首轮候选索引](generation/first_draw_index.csv) · [有文字版本标记的 Opus 评分](evaluation/opus_historical.jsonl.gz) |
 | 对照 Kimi 和智谱对同一译文的判断 | [474 份译文的双轨评分、原始答复与引文复核表](evaluation/WWM-PANEL474-20261126-v1.zip) |
+| 复查新版完整主评和三裁判分析 | [Opus 增量原始回包、2,844 份主评、474 份三裁判对照及 238 份人工同文对照](evaluation/WWM-J1-DELTA-20261122-v1_验收与三裁判分析.zip) |
 | 取人工评分 | [保守数字分析集](human-ratings/WWM-HUMAN-B01-20261125/conservative_numeric.csv) · [完整去标识化观察](human-ratings/WWM-HUMAN-B01-20261125/all_observations.csv) · [质控决定](human-ratings/WWM-HUMAN-B01-20261125/audit_decisions.csv) |
 | 查算题、门禁、句法和混合模型的分母 | [工程与统计表](evaluation/engineering) · [总体清单](inventory.json) |
 | 阅读本批采集前的论文 | [英文 v3.1](manuscript/2026-11-22-v3.1-en.pdf) · [中文对照 v3.1](manuscript/2026-11-22-v3.1-zh.pdf) |
+| 阅读完成三裁判与人工校准后的论文 | [英文 v3.2](manuscript/2026-11-27-v3.2-en.pdf) · [中文对照 v3.2](manuscript/2026-11-27-v3.2-zh.pdf) · [两种语言的排版源与矢量图](manuscript/2026-11-27-v3.2-sources.zip) |
 
 ## 连接数据
 
@@ -21,6 +23,8 @@
 Kimi、智谱的同文评测包内有冻结方案、匿名候选和验收摘要。两张评分表按 `盲号` 和 `轨道` 配对，`内部对照.csv` 将盲号接回首轮候选。每席的逐字引文待核表并列给出裁判引文和对应的候选英文。
 
 六个生成席当前共有 8,532 份主实验译文及 66 份全表术语对照。M4 使用 Google 官方 Gemini API 重跑结果。历史 Opus 表保留原被评英文，`applicable_to_current_text=1` 的 2,370 条才可直接连接到本版同文译文。M4 网页历史译文的评分限于该行的旧英文。
+
+新版主评在这 2,370 条上加入 474 条 API 英文的 Opus 配对。三裁判校准另外取六席各 79 份，共 474 份译文。主评表的候选编号、席位、生成任务接回首轮索引，三裁判表按候选编号和裁判取数。聚合到同一候选的 238 个人工均分可全部连接主评，35 份也在校准样本中。
 
 人工表中 `H_sealed=0` 表示批次截止时为已保存进度；`B_observed=0` 表示尚无人工三项核验。机器的 A/B 与人工的 H／逐项标签来自不同的判断过程。论文 v3.1 为 11 月 22 日的审阅稿，实际团队评阅和本次质控口径以批次说明为准。
 

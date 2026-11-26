@@ -10,11 +10,11 @@
     "applicable_paired_opus": 2370
   },
   "literature": {
-    "canonical_records": 142,
-    "current_manuscript_library": 22,
+    "canonical_records": 143,
+    "current_manuscript_library": 23,
     "local_PDFs": 11,
     "source_counts_before_dedup": {
-      "HSSC-current": 22,
+      "HSSC-current": 23,
       "October-project": 111,
       "Wuxia-localisation": 67,
       "Model-evaluation": 16,
@@ -33,5 +33,13 @@
       "summary": "human-ratings/WWM-HUMAN-B01-20261125/summary.json",
       "status": "H_closeout_B_pending"
     }
-  ]
+  ],
+  "evaluation_closure": {
+    "id": "WWM-J1-DELTA-20261122-v1",
+    "package": "evaluation/WWM-J1-DELTA-20261122-v1_验收与三裁判分析.zip",
+    "primary_first_draws": 2844,
+    "three_judge_candidates": 474,
+    "human_holistic_candidates": 238,
+    "manuscript_date": "2026-11-27"
+  }
 }
