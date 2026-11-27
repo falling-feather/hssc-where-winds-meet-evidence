@@ -5,7 +5,7 @@
 | 需要的材料 | 入口 |
 |---|---|
 | 查一篇文献、DOI、出版页或已有 PDF | [文献目录](literature/catalog.csv) · [BibTeX 总库](literature/references.bib) · [全文来源](literature/fulltext_manifest.csv) |
-| 取当前 HSSC 文献库 | [当前 23 条题录](literature/current_hssc.bib) · [引用登记](literature/current_register.tsv) |
+| 取当前 HSSC 文献库 | [写作文献库](literature/current_hssc.bib) · [引用登记](literature/current_register.tsv) |
 | 核对实机证据和中文来源 | [N100 原始图片与机器可读包](corpus/N100-source-package.zip) · [原始工作表](corpus/N100-source-workbook.xlsx) · [逐条来源及证据分层](corpus/sources.csv) |
 | 复查模型到底收到了什么 | [1,433 个冻结任务](protocol/translation_prompts.jsonl.gz) · [六席配置](protocol/deployments.json) · [237 项核查准则](protocol/criteria.csv) · [裁判双轨量表](protocol/judge_rubrics.json) |
 | 取生成译文与已有机器评分 | [8,598 条主实验及对照译文](generation/translations.jsonl.gz) · [首轮候选索引](generation/first_draw_index.csv) · [有文字版本标记的 Opus 评分](evaluation/opus_historical.jsonl.gz) |
@@ -18,6 +18,7 @@
 | 阅读 v4.1 统计精修及复算 | [英文主稿](manuscript/2026-11-27-v4.1-en.pdf) · [中文主稿](manuscript/2026-11-27-v4.1-zh.pdf) · [双语统计补充、六幅图及可复现数据代码](evaluation/WWM-V41-20261127_统计与复现.zip) · [仅含空表和说明的 40 项盲审分发包](evaluation/WWM-V41-20261127_40项盲审.zip) |
 | 查看作者对 40 份算题译文的逐条判断与 v4.2 论文 | [原始回传、抽样设计、统计补充与复现代码](evaluation/WWM-MATH40-20261127_作者算题复核与复现.zip) · [中文主稿](manuscript/2026-11-27-v4.2-zh.pdf) · [英文主稿](manuscript/2026-11-27-v4.2-en.pdf) |
 | 查看 HSSC v4.3 初投稿及待作者确认事项 | [英文可编辑稿、双语审阅 PDF、独立图件、判据复核工作台及审稿数表](manuscript/2026-11-27-v4.3-author-package.zip) |
+| 阅读 v4.4 中英文正文定稿 | [英文可编辑正文与中英文带图 PDF](manuscript/2026-11-27-v4.4-main-text.zip) |
 
 ## 连接数据
 

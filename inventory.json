@@ -10,11 +10,11 @@
     "applicable_paired_opus": 2370
   },
   "literature": {
-    "canonical_records": 143,
-    "current_manuscript_library": 23,
+    "canonical_records": 144,
+    "current_manuscript_library": 24,
     "local_PDFs": 11,
     "source_counts_before_dedup": {
-      "HSSC-current": 23,
+      "HSSC-current": 24,
       "October-project": 111,
       "Wuxia-localisation": 67,
       "Model-evaluation": 16,
@@ -55,5 +55,10 @@
     "rubric_extension": "69 passages, 207 criteria; independent bilingual content sign-off was not documented. Further rubric validation is optional for the current manuscript.",
     "human_holistic_provenance": "independent ratings by co-authors before discussion",
     "submission_state": "author declarations and access terms pending"
+  },
+  "main_text_edition": {
+    "version": "v4.4",
+    "archive": "manuscript/2026-11-27-v4.4-main-text.zip",
+    "scope": "English editable manuscript body and illustrated English and Chinese main texts"
   }
 }
