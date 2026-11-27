@@ -117,6 +117,45 @@ def verify_closure(entry,index,translations,retained,human):
         assert all(abs(correlation([float(r[k]) for r in paired],h)-v)<1e-10 for k,v in zip(("A","B","Q"),stats["Pearson"]))
 
 
+def verify_v41(entry):
+    base="论文大修/修订实测_v4.1/"
+    model="论文大修/修订实测_v3.2/图表数据/"
+    with ZipFile(root/entry["package"]) as z:
+        assert z.testzip() is None
+        def sheet(path):
+            return list(csv.DictReader(StringIO(z.read(path).decode("utf-8-sig"),newline="")))
+        source={r["source"]:r for r in sheet("证据仓库/corpus/sources.csv")}
+        primary=sheet(model+"新版六席首轮主评.csv")
+        cells={(r["源文"],r["席位"],r["提示档"]):int(r["A功能分"]) for r in primary}
+        terms=sheet(base+"图表数据/术语条件效应与交互.csv")
+        for p1,p0 in (("P2","P1"),("P4","P3")):
+            for hit,n,label in ((True,84,"有命中术语"),(False,390,"无命中术语")):
+                diff=[s-cells[k,m,p0] for (k,m,p),s in cells.items() if p==p1 and bool(source[k]["matched_terms"])==hit]
+                r=next(r for r in terms if r["对比"]==p1+"−"+p0 and r["层"]==label)
+                assert len(diff)==n==int(r["对数"]) and abs(mean(diff)-float(r["差值"]))<1e-10
+        h=sheet(model+"人工整句同文对照.csv")
+        ds=sheet(base+"图表数据/低人工分条件误放行.csv")
+        for r in ds:
+            selected=[a for a in h if r["样本"]=="全体" or a["档位"]=="P5"]
+            negatives=[a for a in selected if float(a["H"])<=float(r["H上限"])]
+            field="Q" if r["指标"]=="Qsem" else r["指标"]
+            assert len(negatives)==int(r["低H分母"])
+            assert sum(float(a[field])>=4 for a in negatives)==int(r["误通过"])
+        repeated=sheet(base+"图表数据/人工重叠分布.csv")
+        assert Counter(int(r["评阅数"]) for r in repeated)=={2:38,3:4}
+        witness=sheet(base+"图表数据/直角边并列句式_精确复算证据.csv")
+        assert len([r for r in witness if r["旧规则是否成式"]=="0" and r["导出斜边"]=="13"])==2
+        keys=sheet(base+"人工复核/40项抽样设计键.csv")
+        assert len(keys)==len({r["盲号"] for r in keys})==len({(r["席位"],r["任务"]) for r in keys})==40
+        assert abs(sum(float(r["设计权重"]) for r in keys)-356)<1e-8
+        with ZipFile(root/entry["human_audit_handoff"]) as public_form:
+            assert set(public_form.namelist())=={"40项未成式译文_独立复核空表.csv","复核说明.txt"}
+            blind=list(csv.DictReader(StringIO(public_form.read("40项未成式译文_独立复核空表.csv").decode("utf-8-sig"))))
+            assert {r["盲号"] for r in blind}=={r["盲号"] for r in keys} and not any(r["人工结论"] for r in blind)
+        for lang,name in (("en","HSSC_Where_Winds_Meet_v4.1.pdf"),("zh","HSSC_燕云十六声_中文统计精修稿_v4.1.pdf")):
+            assert (root/"manuscript"/f"2026-11-27-v4.1-{lang}.pdf").read_bytes()==z.read(base+name)
+
+
 def main():
     inv=json.loads((root/"inventory.json").read_text(encoding="utf8"))
     src=csvrows(root/"corpus/sources.csv");assert len(src)==100 and len({r["source"] for r in src})==100
@@ -140,6 +179,7 @@ def main():
     assert len({(r["candidate"],r["reviewer"]) for r in h})==len(h)
     assert strict==[r for r in h if r["holistic_H"]!="NA" and not r["hard_exclusion"] and r["rapid_block"]=="0"]
     verify_closure(inv["evaluation_closure"],idx,cells,retained,strict)
+    verify_v41(inv["v4_statistical_refinement"])
     assert len(strict)==s["conservative_numeric"]["n"] and abs(mean(int(r["holistic_H"]) for r in strict)-s["conservative_numeric"]["mean_H"])<0.000001
     assert sum(int(r["B_observed"]) for r in h)==s["B_observed"] and sum(r["holistic_H"]=="NA" for r in h)==s["NA"]
     assert sum(int(r["rapid_block"]) for r in h)==s["rapid_screen_count"]

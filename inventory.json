@@ -41,5 +41,11 @@
     "three_judge_candidates": 474,
     "human_holistic_candidates": 238,
     "manuscript_date": "2026-11-27"
+  },
+  "v4_statistical_refinement": {
+    "id": "WWM-V41-20261127",
+    "package": "evaluation/WWM-V41-20261127_统计与复现.zip",
+    "human_audit_handoff": "evaluation/WWM-V41-20261127_40项盲审.zip",
+    "manual_audit_status": "sample_drawn_independent_labels_pending"
   }
 }
