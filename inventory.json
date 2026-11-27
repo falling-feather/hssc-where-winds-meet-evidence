@@ -46,6 +46,7 @@
     "id": "WWM-V41-20261127",
     "package": "evaluation/WWM-V41-20261127_统计与复现.zip",
     "human_audit_handoff": "evaluation/WWM-V41-20261127_40项盲审.zip",
-    "manual_audit_status": "sample_drawn_independent_labels_pending"
+    "manual_audit_status": "single_author_adjudication_received",
+    "manual_audit_result_package": "evaluation/WWM-MATH40-20261127_作者算题复核与复现.zip"
   }
 }

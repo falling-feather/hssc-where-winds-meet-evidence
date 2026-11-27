@@ -155,6 +155,30 @@ def verify_v41(entry):
         for lang,name in (("en","HSSC_Where_Winds_Meet_v4.1.pdf"),("zh","HSSC_燕云十六声_中文统计精修稿_v4.1.pdf")):
             assert (root/"manuscript"/f"2026-11-27-v4.1-{lang}.pdf").read_bytes()==z.read(base+name)
 
+    forms={r["盲号"]:r for r in blind}
+    with ZipFile(root/entry["manual_audit_result_package"]) as release:
+        assert release.testzip() is None
+        def received(path):
+            return list(csv.DictReader(StringIO(release.read(path).decode("utf-8-sig"), newline="")))
+        source_dir=base+"人工复核/"
+        returned=received(source_dir+"40项人工复核_原始回传.csv")
+        assert len(returned)==40 and {r["盲号"] for r in returned}==forms.keys()
+        responses={"人工结论","英文依据或缺失定位","复算式或说明"}
+        for row in returned:
+            original=forms[row["盲号"]]
+            assert row.keys()==original.keys() and all(row[k]==original[k] for k in original.keys()-responses)
+            assert all(row[k].strip() for k in responses)
+        weight={k["盲号"]:float(k["设计权重"]) for k in keys}
+        version="论文大修/修订实测_v4.2/"
+        result=received(version+"图表数据/40项人工复核_加权结果.csv")
+        assert [int(r["样本计数"]) for r in result]==[31,9,0]
+        for r in result:
+            items=[x for x in returned if x["人工结论"]==r["结论"]]
+            assert len(items)==int(r["样本计数"])
+            assert abs(sum(weight[x["盲号"]] for x in items)/356-float(r["356项加权占比"]))<1e-12
+        for lang,name in (("en","HSSC_Where_Winds_Meet_v4.2.pdf"),("zh","HSSC_燕云十六声_中文统计精修稿_v4.2.pdf")):
+            assert (root/"manuscript"/f"2026-11-27-v4.2-{lang}.pdf").read_bytes()==release.read(version+name)
+
 
 def main():
     inv=json.loads((root/"inventory.json").read_text(encoding="utf8"))
