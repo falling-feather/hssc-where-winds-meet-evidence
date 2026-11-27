@@ -180,6 +180,26 @@ def verify_v41(entry):
             assert (root/"manuscript"/f"2026-11-27-v4.2-{lang}.pdf").read_bytes()==release.read(version+name)
 
 
+def verify_current_submission(entry):
+    with ZipFile(root/entry["author_package"]) as package:
+        assert package.testzip() is None
+        files=set(package.namelist())
+        assert {"投稿材料/Manuscript.docx","投稿材料/Supplementary_Information.pdf","Reviewer_numeric_data.zip"}<=files
+        assert {f"投稿材料/Figure_{i}.eps" for i in (1,2,3)}<=files
+        provenance=json.loads(package.read("作者核对/人工评阅来源确认.json"))
+        assert provenance["整句盲评"]["评阅人来源"]=="论文作者团队"
+        with ZipFile(BytesIO(package.read("Reviewer_numeric_data.zip"))) as numerical:
+            def sheet(name):
+                return list(csv.DictReader(StringIO(numerical.read(name).decode("utf-8-sig"),newline="")))
+            first=sheet("first_draws.csv")
+            assert len(first)==2844 and len({r["candidate"] for r in first})==2844
+            for group,n,k in (("pilot",254,19),("extension",1945,262)):
+                full=[r for r in first if r["rubric_set"]==group and all(r[b]=="Pass" for b in ("b1","b2","b3"))]
+                assert len(full)==n and sum(int(r["a"])<=3 for r in full)==k
+            assert len(sheet("author_ratings.csv"))==284 and len(sheet("author_means.csv"))==238
+            assert len(sheet("numerical_author_audit.csv"))==40
+
+
 def main():
     inv=json.loads((root/"inventory.json").read_text(encoding="utf8"))
     src=csvrows(root/"corpus/sources.csv");assert len(src)==100 and len({r["source"] for r in src})==100
@@ -204,6 +224,7 @@ def main():
     assert strict==[r for r in h if r["holistic_H"]!="NA" and not r["hard_exclusion"] and r["rapid_block"]=="0"]
     verify_closure(inv["evaluation_closure"],idx,cells,retained,strict)
     verify_v41(inv["v4_statistical_refinement"])
+    verify_current_submission(inv["hssc_first_submission_draft"])
     assert len(strict)==s["conservative_numeric"]["n"] and abs(mean(int(r["holistic_H"]) for r in strict)-s["conservative_numeric"]["mean_H"])<0.000001
     assert sum(int(r["B_observed"]) for r in h)==s["B_observed"] and sum(r["holistic_H"]=="NA" for r in h)==s["NA"]
     assert sum(int(r["rapid_block"]) for r in h)==s["rapid_screen_count"]

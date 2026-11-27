@@ -48,5 +48,12 @@
     "human_audit_handoff": "evaluation/WWM-V41-20261127_40项盲审.zip",
     "manual_audit_status": "single_author_adjudication_received",
     "manual_audit_result_package": "evaluation/WWM-MATH40-20261127_作者算题复核与复现.zip"
+  },
+  "hssc_first_submission_draft": {
+    "version": "v4.3",
+    "author_package": "manuscript/2026-11-27-v4.3-author-package.zip",
+    "rubric_extension": "69 passages, 207 criteria, independent bilingual content sign-off pending",
+    "human_holistic_provenance": "independent ratings by co-authors before discussion",
+    "submission_state": "author declarations and access terms pending"
   }
 }
