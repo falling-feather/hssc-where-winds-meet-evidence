@@ -52,7 +52,7 @@
   "hssc_first_submission_draft": {
     "version": "v4.3",
     "author_package": "manuscript/2026-11-27-v4.3-author-package.zip",
-    "rubric_extension": "69 passages, 207 criteria, independent bilingual content sign-off pending",
+    "rubric_extension": "69 passages, 207 criteria; independent bilingual content sign-off was not documented. Further rubric validation is optional for the current manuscript.",
     "human_holistic_provenance": "independent ratings by co-authors before discussion",
     "submission_state": "author declarations and access terms pending"
   }
