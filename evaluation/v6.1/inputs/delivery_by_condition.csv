@@ -1,0 +1,15 @@
+﻿stratum,prompt,outputs,within_cap,term_opportunities,term_matches
+screen,P0,1044,592,288,127
+screen,P1,1044,581,288,129
+screen,P2,1044,580,288,279
+screen,P2-full,36,18,30,29
+screen,P3,1044,571,288,124
+screen,P4,1044,570,288,279
+screen,P5,1044,848,288,278
+qualified,P0,378,265,36,17
+qualified,P1,378,271,36,12
+qualified,P2,378,271,36,36
+qualified,P2-full,30,21,12,12
+qualified,P3,378,276,36,9
+qualified,P4,378,276,36,36
+qualified,P5,378,347,36,36

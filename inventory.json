@@ -60,5 +60,20 @@
     "version": "v4.4",
     "archive": "manuscript/2026-11-27-v4.4-main-text.zip",
     "scope": "English editable manuscript body and illustrated English and Chinese main texts"
+  },
+  "v6_1_public_evidence": {
+    "directory": "evaluation/v6.1",
+    "offline_package": "evaluation/WWM-V61-20261129-public-evidence.zip",
+    "version": "v6.1",
+    "first_draws": 2844,
+    "form_pairs": 1422,
+    "scored_pairs": 474,
+    "pareto_options": 12,
+    "political_outputs": 144,
+    "political_sources": 4,
+    "passage_family_bootstrap_draws": 10000,
+    "bootstrap_seed": 20261129,
+    "main_figures": 5,
+    "supplementary_figures": 3
   }
 }

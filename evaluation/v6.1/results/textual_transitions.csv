@@ -1,0 +1,13 @@
+﻿source,feature,p4,p5,both,lost,gained,neither
+BM-021,name_flag,18,18,18,0,0,0
+BM-021,relation_flag,18,18,18,0,0,0
+BM-021,secondary_flag,9,9,9,0,0,9
+BM-022,name_flag,18,18,18,0,0,0
+BM-022,relation_flag,18,18,18,0,0,0
+BM-022,secondary_flag,3,10,3,0,7,8
+BM-030,name_flag,14,16,14,0,2,2
+BM-030,relation_flag,14,14,13,1,1,3
+BM-030,secondary_flag,7,4,2,5,2,9
+BM-031,name_flag,18,18,18,0,0,0
+BM-031,relation_flag,18,17,17,1,0,0
+BM-031,secondary_flag,18,18,18,0,0,0

@@ -1,0 +1,40 @@
+{
+  "1": {
+    "zh_title": "同一条政治对白的三种实际译法",
+    "zh": "Astra 两份首轮译文的清单三项均通过，整句功能分别为 5 分和 4 分。P4 提示没有给出上限，P5 同时给出了 84 个 Unicode 字符的上限和内容优先级。第三行是 Sol 同一 P5 提示下第二轮独立生成的 83 字符译文，仅用于比较措辞。该题两个提示均没有挂载术语条目。"
+  },
+  "2": {
+    "zh_title": "变短、达标与功能分变化",
+    "zh": "左图覆盖六种部署、六条件中 P4 与 P5 的三轮生成，共 1,422 对同源译文。横轴为 P5 减 P4 的字符数。右图限定在两份英文均有主评的 474 对首轮译文上。P4 按相同上限事后回测，110 对由超限转为合规，其中 48 对整句分下降，49 对持平，13 对上升。两档是各自从中文生成的译文。"
+  },
+  "3": {
+    "zh_title": "质量目标的定义改变了经验前沿",
+    "zh": "每点对应一种部署在一个提示条件下的 79 份首轮译文。两个面板的横轴均为字符达标率，纵轴分别为五分制整句功能达到 4 分的比例和整句均分。若另一个方案在两项指标上均不差且至少一项更好，则该方案被支配。外圈标出十二个实测方案中未被支配的点。"
+  },
+  "4": {
+    "zh_title": "名称留下时，哪些关系仍能在英语中定位",
+    "zh": "每行覆盖同一源句、同一部署和轮次的 18 对 P4、P5 译文。上四行分别核查四条政治对白的谓词关系。下两行核查盈盈一句的双方名称线索和主语位置上的机构称谓。每格均为配对计数。规则未命中表明指定词面依据缺席，读者能否从场景补出关系则需要另外判断。"
+  },
+  "5": {
+    "zh_title": "清单全过时的分歧，以及复核分歧的依据",
+    "zh": "三位裁判均判清单全过的 308 份译文中，被零席、一席、两席、三席评为整句不高于 3 分的分别有 256、33、13、6 份。右栏另取自全量首轮主评。珠宝题的最小解可以从余数条件独立求出，郭昕誓词的同一组英文否定则引出了节奏和字面义两种判读。"
+  },
+  "S1": {
+    "zh_title": "缩短程度与评分差的关联",
+    "zh": "左图从字符缩短量和整句分差中分别去除源句、部署两个固定效应。点表示配对位置，重合观测的点面积随数量增加。线和色带给出残差回归斜率及其题族重抽 95% 区间。4.2% 是额外控制这两个固定效应后，缩短一项对剩余评分变化的偏 R²。右图另保留 P4 的起始长度与分数，或限于直接画面组。色带衡量斜率的不确定性。P5 同时改变了上限和内容优先级。",
+    "en_title": "The observed shortening association is modest at the individual-pair level",
+    "en": "Both variables are residualised on source and deployment. Area increases for coincident pair positions. The line and band report the partial slope and its 95% passage-family bootstrap interval. Shortening accounts for 4.2% of the remaining score variation after the two fixed effects. The other specifications add P4 length and grade as covariates or use the screen-evidenced passages. The band describes uncertainty in the slope. P5 changed the content priorities as well as the character limit."
+  },
+  "S2": {
+    "zh_title": "目标定义与题族重抽下的前沿成员",
+    "zh": "每次按题族有放回抽样，完整保留十二个方案在各入选源题上的观测，重新计算字符达标率及所选质量指标。菱形为全样本非支配方案，色条为 10,000 次重抽中的入选频率。Sol 的 P4 方案在四分达标率和均分两种目标下分别入选 95.89% 和 31.69%。这些频率描述本语料内部的稳定性。",
+    "en_title": "Frontier membership depends on the quality objective",
+    "en": "Each family draw retains the same sources for all twelve options. Cap compliance and the selected quality measure are recomputed before checking dominance. Diamonds mark full-sample frontier membership. Bars show the fraction of 10,000 resamples in which the option entered the frontier. Sol under P4 entered 95.89% of frontiers defined by reaching grade four and 31.69% of those defined by mean grade. Frequencies describe stability within this corpus."
+  },
+  "S3": {
+    "zh_title": "一个机构词出现或省去后，仍要核对它指谁",
+    "zh": "左栏展开 BM-030 的 18 对独立生成，按部署和轮次配对。左点和右点分别表示 P4 与 P5；实心表示并列主语中有 ruler(s)、court 或 government。右栏是对应首轮的英文原词。Qwen3-4B 的短译出现 Northern Court，原来的 Song 词形却消失了；Gemma 两档都保留 Song court，也都用 cared if they lived。箭头连接同一源文的两个输出。此项记录显性措辞，未测量玩家理解。",
+    "en_title": "An institutional expression can appear even as a specific name disappears",
+    "en": "The 18 pairs are indexed by deployment and draw for BM-030. Left and right dots represent the separately generated P4 and P5 outputs. A filled dot indicates ruler(s), court or government in the coordinated subject. The right panel quotes the corresponding first draws. The Qwen output introduces Northern Court while dropping the literal Song name. Both Gemma outputs keep Song court and use cared if they lived. The markers record explicit wording. Player comprehension was not measured."
+  }
+}

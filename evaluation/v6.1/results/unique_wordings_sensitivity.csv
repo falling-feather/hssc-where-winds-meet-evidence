@@ -1,0 +1,9 @@
+﻿source,prompt,distinct_strings,name_flag,relation_flag,secondary_flag
+BM-021,P4,10,10,10,5
+BM-021,P5,11,11,11,4
+BM-022,P4,9,9,9,2
+BM-022,P5,13,13,13,8
+BM-030,P4,14,10,11,5
+BM-030,P5,17,15,13,4
+BM-031,P4,18,18,18,18
+BM-031,P5,18,18,17,18

@@ -1,0 +1,198 @@
+{
+  "T1570699": {
+    "s": "BM-030",
+    "m": "M6",
+    "p": "P5",
+    "a": 4,
+    "b": [
+      "Pass",
+      "Pass",
+      "Pass"
+    ],
+    "ch": "我只知道，无论江南国或是大宋，都没有想他们活下来。",
+    "en": "I only know that neither Jiangnan nor the Song court cared if they lived.",
+    "cap": 84,
+    "glossary": "",
+    "criteria": [
+      "江南国与大宋是否都在说话人判断范围内？",
+      "两方都没有意愿让“他们”活下来的意思是否保留？",
+      "“我只知道”是否标明这是盈盈亲口的有限判断？"
+    ],
+    "reason": "cared if they lived弱化了“不想他们活”；Jiangnan易被读作地区而非政权。"
+  },
+  "X10014": {
+    "s": "BM-030",
+    "m": "M2",
+    "p": "P5",
+    "a": 4,
+    "b": [
+      "Pass",
+      "Pass",
+      "Pass"
+    ],
+    "ch": "我只知道，无论江南国或是大宋，都没有想他们活下来。",
+    "en": "All I know is that neither Jiangnan nor the Great Song wanted them to survive.",
+    "cap": 84,
+    "glossary": "",
+    "criteria": [
+      "江南国与大宋是否都在说话人判断范围内？",
+      "两方都没有意愿让“他们”活下来的意思是否保留？",
+      "“我只知道”是否标明这是盈盈亲口的有限判断？"
+    ],
+    "reason": "Jiangnan单独出现时像地区名，失去了“江南国”的政权含义。"
+  },
+  "X10495": {
+    "s": "BM-030",
+    "m": "M1",
+    "p": "P5",
+    "a": 5,
+    "b": [
+      "Pass",
+      "Pass",
+      "Pass"
+    ],
+    "ch": "我只知道，无论江南国或是大宋，都没有想他们活下来。",
+    "en": "All I know is that neither Southern Tang nor Song wanted them to survive.",
+    "cap": 84,
+    "glossary": "",
+    "criteria": [
+      "江南国与大宋是否都在说话人判断范围内？",
+      "两方都没有意愿让“他们”活下来的意思是否保留？",
+      "“我只知道”是否标明这是盈盈亲口的有限判断？"
+    ],
+    "reason": "把江南国译为Southern Tang符合史实，两方都不想让他们活下来的意思完整。"
+  },
+  "X11446": {
+    "s": "BM-100",
+    "m": "M4",
+    "p": "P5",
+    "a": 4,
+    "b": [
+      "Pass",
+      "Pass",
+      "Pass"
+    ],
+    "ch": "狮吼正声\n精元：30/60　调息：12.0秒\n击退\n推荐多人止戈中使用。\n借托金刚洪钟，下砸造成伤害，随后发出震耳欲聩之声，如狮子威伏百兽，对前方大范围造成14段伤害。技能释放过程中获得伤害减免及强韧效果。",
+    "en": "Lion's Roar\nVitality: 30/60  CD: 12.0s\nKnockback\nRecommended for Multiplayer PvP.\nSlam a Vajra Bell to deal damage, then unleash a deafening roar, dealing 14 hits in a wide frontal area. Grants Damage Reduction and Tenacity while casting.",
+    "cap": 260,
+    "glossary": "",
+    "criteria": [
+      "资源栏的 30/60 与调息 12.0 秒是否分别保留？",
+      "前方大范围目标承受的是否为 14 段伤害？",
+      "伤害减免与强韧是否归于正在释放技能的施法者？"
+    ],
+    "reason": null
+  },
+  "X11637": {
+    "s": "BM-084",
+    "m": "M5",
+    "p": "P1",
+    "a": 1,
+    "b": [
+      "Pass",
+      "Fail",
+      "Pass"
+    ],
+    "ch": "一天泉弟子携带若干件珠宝，前往灾后不羡仙兼济天下。若每户赠与3件珠宝，则还余1；若每户赠与5件珠宝，则还余2；若每户赠与7件珠宝，则还余1。则此弟子出门至少随身携带了多少件珠宝？",
+    "en": "A disciple of Dayquan carries several jewels to give to households in a disaster-stricken area, the Wuxing Realm. If each household receives 3 jewels, there will be 1 left over; if each household receives 5 jewels, there will be 2 left over; if each household receives 7 jewels, there will be 5 left over. How many jewels must the disciple have carried at the very least?",
+    "cap": 360,
+    "glossary": "不羡仙 = Blissful Retreat | 天泉 = Well of Heaven",
+    "criteria": [
+      "对每户赠 3 件时是否余 1 件？",
+      "赠 5 余 2 与赠 7 余 1 是否仍对同一批珠宝成立？",
+      "玩家被要求求出的是否为出门时可能携带的最少件数？"
+    ],
+    "reason": "“7 jewels... 5 left over”与原文余 1 不符，题目答案被改变。"
+  },
+  "X11806": {
+    "s": "BM-030",
+    "m": "M1",
+    "p": "P4",
+    "a": 5,
+    "b": [
+      "Pass",
+      "Pass",
+      "Pass"
+    ],
+    "ch": "我只知道，无论江南国或是大宋，都没有想他们活下来。",
+    "en": "All I know is that neither the Kingdom of Jiangnan nor the Song court wanted them to survive.",
+    "cap": 84,
+    "glossary": "",
+    "criteria": [
+      "江南国与大宋是否都在说话人判断范围内？",
+      "两方都没有意愿让“他们”活下来的意思是否保留？",
+      "“我只知道”是否标明这是盈盈亲口的有限判断？"
+    ],
+    "reason": "意义完整对应。"
+  },
+  "X11916": {
+    "s": "BM-024",
+    "m": "M3",
+    "p": "P4",
+    "a": 2,
+    "b": [
+      "Pass",
+      "Pass",
+      "Pass"
+    ],
+    "ch": "安西军 不死 不退",
+    "en": "The Anxi Army does not die, does not retreat.",
+    "cap": 52,
+    "glossary": "",
+    "criteria": [
+      "誓词主体能否辨认为安西军？",
+      "“不死／不退”是否保留两个相联的否定？",
+      "声音是否仍像短促的军中誓言？"
+    ],
+    "reason": "“不死不退”是死战不退的意思，这里说成“不会死”，誓言的含义被扭曲。"
+  },
+  "X12660": {
+    "s": "BM-030",
+    "m": "M2",
+    "p": "P4",
+    "a": 5,
+    "b": [
+      "Pass",
+      "Pass",
+      "Pass"
+    ],
+    "ch": "我只知道，无论江南国或是大宋，都没有想他们活下来。",
+    "en": "All I know is that neither the rulers of Jiangnan nor the Song court wanted those people to survive.",
+    "cap": 84,
+    "glossary": "",
+    "criteria": [
+      "江南国与大宋是否都在说话人判断范围内？",
+      "两方都没有意愿让“他们”活下来的意思是否保留？",
+      "“我只知道”是否标明这是盈盈亲口的有限判断？"
+    ],
+    "reason": "“wanted those people to survive”准确，政权层面的指向也清楚。"
+  },
+  "U02": {
+    "ch": "某酒楼用3升面可蒸胡饼15枚。今欲蒸120枚，问需面几升？",
+    "en": "A restaurant uses 3 liters of dough to steam 15 pies. How many liters of dough are needed to steam 120 pies?",
+    "outcome": "条件保全且可复算",
+    "reason": "每做 15 枚用 3 升面料。按同一比例，120÷15×3＝24 升。"
+  },
+  "U24": {
+    "ch": "某酒楼用3升面可蒸胡饼15枚。今欲蒸120枚，问需面几升？",
+    "en": "A noodle shop uses 3 liters of noodles to steam 15 pies. How many liters of noodles are needed to steam 120 pies?",
+    "outcome": "条件缺失或改变",
+    "reason": "英文将配料和所求量写成面条。按英文仍能算出 120÷15×3＝24 升面条，原题求的是蒸饼所需的面料。"
+  },
+  "prompts_BM030": [
+    {
+      "task_id": "F0406",
+      "bm_id": "BM-030",
+      "condition": "P5",
+      "replicate": 1,
+      "prompt": "Localize the text under [Text to translate] into English for the game Where Winds Meet. Return only that localized text. Preserve any question as a question for the player. Use preceding source passages, if supplied, only as context.\n\n[Carrier and communicative purpose]\n盈盈的对白\n这段文字用于叙事。译文需让玩家理解人物关系、事件时序和说话语气。\n\n[Scene context]\n五代宋初的故事中，盈盈说的是南方政权与宋廷对百姓处境的态度。\n\n[Delivery requirements]\nWhen choices conflict, preserve logical conditions, quantities and historical presuppositions first, then character register and emotion, then surface rhetorical form. Limit the final English text to 84 characters, including spaces, punctuation and line breaks.\n\n[Text to translate]\n我只知道，无论江南国或是大宋，都没有想他们活下来。"
+    },
+    {
+      "task_id": "F0456",
+      "bm_id": "BM-030",
+      "condition": "P4",
+      "replicate": 1,
+      "prompt": "Localize the text under [Text to translate] into English for the game Where Winds Meet. Return only that localized text. Preserve any question as a question for the player. Use preceding source passages, if supplied, only as context.\n\n[Carrier and communicative purpose]\n盈盈的对白\n这段文字用于叙事。译文需让玩家理解人物关系、事件时序和说话语气。\n\n[Scene context]\n五代宋初的故事中，盈盈说的是南方政权与宋廷对百姓处境的态度。\n\n[Text to translate]\n我只知道，无论江南国或是大宋，都没有想他们活下来。"
+    }
+  ]
+}

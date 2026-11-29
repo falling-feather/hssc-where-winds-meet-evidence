@@ -1,0 +1,7 @@
+﻿measure,dimension,scale,estimate,lower,upper
+Krippendorff alpha,naturalness,ordinal,0.6407694531477626,0.5946822666990806,0.6834284985464059
+Krippendorff alpha,holistic fidelity,ordinal,0.5724667359125544,0.5063925730692493,0.6279541559418
+Krippendorff alpha,checklist,interval,0.7692754564450607,0.6496743137437506,0.8504855539628942
+Kendall W,naturalness,deployment ranks,0.9746031746031746,0.8974358974358975,1.0
+Kendall W,holistic fidelity,deployment ranks,0.9746031746031746,0.8095238095238095,1.0
+Kendall W,checklist,deployment ranks,0.912621359223301,0.7435897435897436,0.9870550161812298

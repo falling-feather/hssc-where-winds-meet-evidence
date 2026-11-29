@@ -1,0 +1,5 @@
+*.eps binary
+*.png binary
+# Line breaks and spaces inside quoted model outputs contribute to the measured length.
+inputs/political_outputs.csv -text -whitespace
+results/textual_evidence_144.csv -text -whitespace

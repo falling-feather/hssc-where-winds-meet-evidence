@@ -200,6 +200,36 @@ def verify_current_submission(entry):
             assert len(sheet("numerical_author_audit.csv"))==40
 
 
+def verify_public_v61(entry, index, translations):
+    study = root / entry["directory"]
+    first = csvrows(study / "inputs/first_draws.csv")
+    assert len(first) == entry["first_draws"] and {r["candidate"] for r in first} == index.keys()
+    cases = csvrows(study / "inputs/political_outputs.csv")
+    assert len(cases) == entry["political_outputs"]
+    assert len({r["source"] for r in cases}) == entry["political_sources"]
+    for r in cases:
+        source = translations[r["seat"], r["task"]]
+        assert (source["source"], source["prompt"], source["replicate"], source["english"]) == (
+            r["source"], r["prompt"], int(r["rep"]), r["english"])
+    assert len(csvrows(study / "inputs/form_pairs.csv")) == entry["form_pairs"]
+    assert len(csvrows(study / "results/paired_first_draws.csv")) == entry["scored_pairs"]
+    assert len(csvrows(study / "results/pareto_all.csv")) == entry["pareto_options"]
+    for subdir, prefix, count in (("", "Fig", entry["main_figures"]),
+                                  ("supplementary", "FigS", entry["supplementary_figures"])):
+        for i in range(1, count + 1):
+            for suffix in ("_EN.eps", "_CN.pdf"):
+                assert (study / "figures" / subdir / f"{prefix}{i}{suffix}").is_file()
+    assert all((study / "figures" / f"figure-atlas-{lang}.pdf").is_file() for lang in ("EN", "CN"))
+    with ZipFile(root / entry["offline_package"]) as bundle:
+        assert bundle.testzip() is None
+        for name in ("README.md", "inputs/political_outputs.csv", "results/textual_evidence_144.csv",
+                     "figures/figure-atlas-EN.pdf", "figures/figure-atlas-CN.pdf"):
+            assert "v6.1/"+name in bundle.namelist()
+        for lang in ("EN", "CN"):
+            name=f"figures/figure-atlas-{lang}.pdf"
+            assert bundle.read("v6.1/"+name)==(study/name).read_bytes()
+
+
 def main():
     inv=json.loads((root/"inventory.json").read_text(encoding="utf8"))
     src=csvrows(root/"corpus/sources.csv");assert len(src)==100 and len({r["source"] for r in src})==100
@@ -225,6 +255,7 @@ def main():
     verify_closure(inv["evaluation_closure"],idx,cells,retained,strict)
     verify_v41(inv["v4_statistical_refinement"])
     verify_current_submission(inv["hssc_first_submission_draft"])
+    verify_public_v61(inv["v6_1_public_evidence"], idx, cells)
     assert len(strict)==s["conservative_numeric"]["n"] and abs(mean(int(r["holistic_H"]) for r in strict)-s["conservative_numeric"]["mean_H"])<0.000001
     assert sum(int(r["B_observed"]) for r in h)==s["B_observed"] and sum(r["holistic_H"]=="NA" for r in h)==s["NA"]
     assert sum(int(r["rapid_block"]) for r in h)==s["rapid_screen_count"]

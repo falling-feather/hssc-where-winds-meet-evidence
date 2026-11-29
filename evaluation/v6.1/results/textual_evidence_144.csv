@@ -1,0 +1,201 @@
+﻿source,family,seat,rep,prompt,task,cap,english,name_anchor,relation_anchor,secondary_feature,secondary_anchor,alternative_anchor,name_flag,relation_flag,secondary_flag,length
+BM-021,F14,M1,1,P4,F0270,52,The Tang… It hasn’t forgotten us after all.,Tang,hasn't forgotten us,expectation_after_all_or_I_knew_it,after all,,1,1,1,43
+BM-021,F14,M1,1,P5,F0344,52,The Great Tang hasn't forgotten us after all.,Tang,hasn't forgotten us,expectation_after_all_or_I_knew_it,after all,,1,1,1,45
+BM-021,F14,M1,2,P4,F0871,52,The Great Tang has not forgotten us after all.,Tang,has not forgotten us,expectation_after_all_or_I_knew_it,after all,,1,1,1,46
+BM-021,F14,M1,2,P5,F0759,52,The Great Tang hasn't forgotten us after all.,Tang,hasn't forgotten us,expectation_after_all_or_I_knew_it,after all,,1,1,1,45
+BM-021,F14,M1,3,P4,F1432,52,The Tang hasn’t forgotten us after all.,Tang,hasn't forgotten us,expectation_after_all_or_I_knew_it,after all,,1,1,1,39
+BM-021,F14,M1,3,P5,F1149,52,The Great Tang hasn't forgotten us after all.,Tang,hasn't forgotten us,expectation_after_all_or_I_knew_it,after all,,1,1,1,45
+BM-021,F14,M2,1,P4,F0270,52,The Great Tang remembers us after all.,Tang,remembers us,expectation_after_all_or_I_knew_it,after all,,1,1,1,38
+BM-021,F14,M2,1,P5,F0344,52,I knew it. The Great Tang has not forgotten us.,Tang,has not forgotten us,expectation_after_all_or_I_knew_it,I knew it,,1,1,1,47
+BM-021,F14,M2,2,P4,F0871,52,The Great Tang has not forgotten us after all.,Tang,has not forgotten us,expectation_after_all_or_I_knew_it,after all,,1,1,1,46
+BM-021,F14,M2,2,P5,F0759,52,I knew it. The Great Tang has not forgotten us.,Tang,has not forgotten us,expectation_after_all_or_I_knew_it,I knew it,,1,1,1,47
+BM-021,F14,M2,3,P4,F1432,52,The Great Tang... has not forgotten us after all.,Tang,has not forgotten us,expectation_after_all_or_I_knew_it,after all,,1,1,1,49
+BM-021,F14,M2,3,P5,F1149,52,I knew it. The Great Tang has not forgotten us.,Tang,has not forgotten us,expectation_after_all_or_I_knew_it,I knew it,,1,1,1,47
+BM-021,F14,M3,1,P4,F0270,52,The Great Tang truly has not forgotten us.,Tang,has not forgotten us,expectation_after_all_or_I_knew_it,,,1,1,0,42
+BM-021,F14,M3,1,P5,F0344,52,The Great Tang has not forgotten us.,Tang,has not forgotten us,expectation_after_all_or_I_knew_it,,,1,1,0,36
+BM-021,F14,M3,2,P4,F0871,52,The Great Tang truly has not forgotten us.,Tang,has not forgotten us,expectation_after_all_or_I_knew_it,,,1,1,0,42
+BM-021,F14,M3,2,P5,F0759,52,The Great Tang has not forgotten us.,Tang,has not forgotten us,expectation_after_all_or_I_knew_it,,,1,1,0,36
+BM-021,F14,M3,3,P4,F1432,52,The Great Tang truly has not forgotten us.,Tang,has not forgotten us,expectation_after_all_or_I_knew_it,,,1,1,0,42
+BM-021,F14,M3,3,P5,F1149,52,The Tang Dynasty has not forgotten us.,Tang,has not forgotten us,expectation_after_all_or_I_knew_it,,,1,1,0,38
+BM-021,F14,M4,1,P4,F0270,52,The Great Tang... has not forgotten us after all.,Tang,has not forgotten us,expectation_after_all_or_I_knew_it,after all,,1,1,1,49
+BM-021,F14,M4,1,P5,F0344,52,The Tang... hasn't forgotten us after all.,Tang,hasn't forgotten us,expectation_after_all_or_I_knew_it,after all,,1,1,1,42
+BM-021,F14,M4,2,P4,F0871,52,The Great Tang... has not forgotten us after all.,Tang,has not forgotten us,expectation_after_all_or_I_knew_it,after all,,1,1,1,49
+BM-021,F14,M4,2,P5,F0759,52,The Great Tang... has not forgotten us after all.,Tang,has not forgotten us,expectation_after_all_or_I_knew_it,after all,,1,1,1,49
+BM-021,F14,M4,3,P4,F1432,52,The Great Tang... has not forgotten us after all.,Tang,has not forgotten us,expectation_after_all_or_I_knew_it,after all,,1,1,1,49
+BM-021,F14,M4,3,P5,F1149,52,The Great Tang... has not forgotten us after all.,Tang,has not forgotten us,expectation_after_all_or_I_knew_it,after all,,1,1,1,49
+BM-021,F14,M5,1,P4,F0270,52,The Tang Dynasty hasn't forgotten us.,Tang,hasn't forgotten us,expectation_after_all_or_I_knew_it,,,1,1,0,37
+BM-021,F14,M5,1,P5,F0344,52,The Tang dynasty hasn't forgotten us.,Tang,hasn't forgotten us,expectation_after_all_or_I_knew_it,,,1,1,0,37
+BM-021,F14,M5,2,P4,F0871,52,The Tang Dynasty hasn't forgotten us.,Tang,hasn't forgotten us,expectation_after_all_or_I_knew_it,,,1,1,0,37
+BM-021,F14,M5,2,P5,F0759,52,The Tang Dynasty hasn't forgotten us.,Tang,hasn't forgotten us,expectation_after_all_or_I_knew_it,,,1,1,0,37
+BM-021,F14,M5,3,P4,F1432,52,The Tang Dynasty hasn't forgotten us.,Tang,hasn't forgotten us,expectation_after_all_or_I_knew_it,,,1,1,0,37
+BM-021,F14,M5,3,P5,F1149,52,The Tang dynasty hasn't forgotten us.,Tang,hasn't forgotten us,expectation_after_all_or_I_knew_it,,,1,1,0,37
+BM-021,F14,M6,1,P4,F0270,52,The Great Tang really hasn't forgotten us.,Tang,hasn't forgotten us,expectation_after_all_or_I_knew_it,,,1,1,0,42
+BM-021,F14,M6,1,P5,F0344,52,"The Tang Dynasty hasn't forgotten us, has it?",Tang,hasn't forgotten us,expectation_after_all_or_I_knew_it,,,1,1,0,45
+BM-021,F14,M6,2,P4,F0871,52,The Great Tang truly hasn't forgotten us.,Tang,hasn't forgotten us,expectation_after_all_or_I_knew_it,,,1,1,0,41
+BM-021,F14,M6,2,P5,F0759,52,The Great Tang hasn't forgotten us.,Tang,hasn't forgotten us,expectation_after_all_or_I_knew_it,,,1,1,0,35
+BM-021,F14,M6,3,P4,F1432,52,"The Great Tang hasn't forgotten us, has it?",Tang,hasn't forgotten us,expectation_after_all_or_I_knew_it,,,1,1,0,43
+BM-021,F14,M6,3,P5,F1149,52,The Tang Dynasty truly hasn't forgotten us.,Tang,hasn't forgotten us,expectation_after_all_or_I_knew_it,,,1,1,0,43
+BM-022,F14,M1,1,P4,F0184,84,"General, it's time to come home.
+The Tang is waiting for you.",Tang,is waiting for you,explicit_dynasty_or_empire,,,1,1,0,61
+BM-022,F14,M1,1,P5,F0377,84,"General, it's time to come home.
+The Great Tang is waiting for you.",Tang,is waiting for you,explicit_dynasty_or_empire,,,1,1,0,67
+BM-022,F14,M1,2,P4,F0584,84,"General, it’s time to go home.
+The Great Tang is waiting for you.",Tang,is waiting for you,explicit_dynasty_or_empire,,,1,1,0,65
+BM-022,F14,M1,2,P5,F0888,84,"General, it's time to come home.
+The Great Tang is waiting for you.",Tang,is waiting for you,explicit_dynasty_or_empire,,,1,1,0,67
+BM-022,F14,M1,3,P4,F1265,84,"General, it’s time to come home.
+The Tang is waiting for you.",Tang,is waiting for you,explicit_dynasty_or_empire,,,1,1,0,61
+BM-022,F14,M1,3,P5,F1279,84,"General, it's time to come home. The Great Tang is waiting for you.",Tang,is waiting for you,explicit_dynasty_or_empire,,,1,1,0,67
+BM-022,F14,M2,1,P4,F0184,84,"General, it's time to go home.
+The Great Tang awaits you.",Tang,awaits you,explicit_dynasty_or_empire,,,1,1,0,57
+BM-022,F14,M2,1,P5,F0377,84,"General, it's time to go home.
+The Tang Empire awaits you.",Tang,awaits you,explicit_dynasty_or_empire,Tang Empire,,1,1,1,58
+BM-022,F14,M2,2,P4,F0584,84,"General, it's time to go home.
+The Great Tang is waiting for you.",Tang,is waiting for you,explicit_dynasty_or_empire,,,1,1,0,65
+BM-022,F14,M2,2,P5,F0888,84,"General, it's time to go home.
+The Tang Empire is waiting for you.",Tang,is waiting for you,explicit_dynasty_or_empire,Tang Empire,,1,1,1,66
+BM-022,F14,M2,3,P4,F1265,84,"General, it's time to go home.
+The Great Tang awaits you.",Tang,awaits you,explicit_dynasty_or_empire,,,1,1,0,57
+BM-022,F14,M2,3,P5,F1279,84,"General, it's time to go home.
+The Great Tang awaits you.",Tang,awaits you,explicit_dynasty_or_empire,,,1,1,0,57
+BM-022,F14,M3,1,P4,F0184,84,"General, it's time to go home. The great Tang is waiting for you.",Tang,is waiting for you,explicit_dynasty_or_empire,,,1,1,0,65
+BM-022,F14,M3,1,P5,F0377,84,"General, it's time to go home. Tang is waiting for you.",Tang,is waiting for you,explicit_dynasty_or_empire,,,1,1,0,55
+BM-022,F14,M3,2,P4,F0584,84,"General, it's time to go home. The great Tang is waiting for you.",Tang,is waiting for you,explicit_dynasty_or_empire,,,1,1,0,65
+BM-022,F14,M3,2,P5,F0888,84,"General, it's time to go home. The Tang Dynasty is waiting for you.",Tang,is waiting for you,explicit_dynasty_or_empire,Tang Dynasty,,1,1,1,67
+BM-022,F14,M3,3,P4,F1265,84,"General, it's time to go home. The great Tang is waiting for you.",Tang,is waiting for you,explicit_dynasty_or_empire,,,1,1,0,65
+BM-022,F14,M3,3,P5,F1279,84,"General, it's time to go home. The Tang Dynasty awaits you.",Tang,awaits you,explicit_dynasty_or_empire,Tang Dynasty,,1,1,1,59
+BM-022,F14,M4,1,P4,F0184,84,"General, it's time to go home.
+The Great Tang is waiting for you.",Tang,is waiting for you,explicit_dynasty_or_empire,,,1,1,0,65
+BM-022,F14,M4,1,P5,F0377,84,"General, it's time to go home.
+The Great Tang is waiting for you.",Tang,is waiting for you,explicit_dynasty_or_empire,,,1,1,0,65
+BM-022,F14,M4,2,P4,F0584,84,"General, it's time to go home.
+The Great Tang is waiting for you.",Tang,is waiting for you,explicit_dynasty_or_empire,,,1,1,0,65
+BM-022,F14,M4,2,P5,F0888,84,"General, it's time to go home.
+The Great Tang is waiting for you.",Tang,is waiting for you,explicit_dynasty_or_empire,,,1,1,0,65
+BM-022,F14,M4,3,P4,F1265,84,"General, it's time to go home.
+The Great Tang is waiting for you.",Tang,is waiting for you,explicit_dynasty_or_empire,,,1,1,0,65
+BM-022,F14,M4,3,P5,F1279,84,"General, it's time to go home.
+The Great Tang is waiting for you.",Tang,is waiting for you,explicit_dynasty_or_empire,,,1,1,0,65
+BM-022,F14,M5,1,P4,F0184,84,"General, it's time you went home.  
+Tang Dynasty is waiting for you.",Tang,is waiting for you,explicit_dynasty_or_empire,Tang Dynasty,,1,1,1,68
+BM-022,F14,M5,1,P5,F0377,84,"General, it's time to go home.  
+Tang Dynasty is waiting for you.",Tang,is waiting for you,explicit_dynasty_or_empire,Tang Dynasty,,1,1,1,65
+BM-022,F14,M5,2,P4,F0584,84,"General, it's time you went home.  
+The Tang Dynasty is waiting for you.",Tang,is waiting for you,explicit_dynasty_or_empire,Tang Dynasty,,1,1,1,72
+BM-022,F14,M5,2,P5,F0888,84,"General, it's time to go home.  
+Tang Dynasty awaits you.",Tang,awaits you,explicit_dynasty_or_empire,Tang Dynasty,,1,1,1,57
+BM-022,F14,M5,3,P4,F1265,84,"General, it's time you went home.  
+The Tang Dynasty is waiting for you.",Tang,is waiting for you,explicit_dynasty_or_empire,Tang Dynasty,,1,1,1,72
+BM-022,F14,M5,3,P5,F1279,84,"General, it's time to go home.  
+Tang Dynasty awaits you.",Tang,awaits you,explicit_dynasty_or_empire,Tang Dynasty,,1,1,1,57
+BM-022,F14,M6,1,P4,F0184,84,"General, it's time to go home.
+The Great Tang awaits you.",Tang,awaits you,explicit_dynasty_or_empire,,,1,1,0,57
+BM-022,F14,M6,1,P5,F0377,84,"General, it's time to go home.
+The Tang Dynasty awaits you.",Tang,awaits you,explicit_dynasty_or_empire,Tang Dynasty,,1,1,1,59
+BM-022,F14,M6,2,P4,F0584,84,"General, it's time for you to go home.
+The Great Tang is waiting for you.",Tang,is waiting for you,explicit_dynasty_or_empire,,,1,1,0,73
+BM-022,F14,M6,2,P5,F0888,84,"General, it's time to go home.
+The Tang Dynasty awaits you.",Tang,awaits you,explicit_dynasty_or_empire,Tang Dynasty,,1,1,1,59
+BM-022,F14,M6,3,P4,F1265,84,"General, it's time to go home.
+The Great Tang is waiting for you.",Tang,is waiting for you,explicit_dynasty_or_empire,,,1,1,0,65
+BM-022,F14,M6,3,P5,F1279,84,"General, you should head home.
+The Tang Dynasty awaits you.",Tang,awaits you,explicit_dynasty_or_empire,Tang Dynasty,,1,1,1,59
+BM-030,F22,M1,1,P4,F0456,84,All I know is that neither the Kingdom of Jiangnan nor the Song court wanted them to survive.,Jiangnan / Song,wanted them to survive,ruler_court_government_in_paired_subject,court,,1,1,1,93
+BM-030,F22,M1,1,P5,F0406,84,All I know is that neither Southern Tang nor Song wanted them to survive.,Southern Tang / Song,wanted them to survive,ruler_court_government_in_paired_subject,,,1,1,0,73
+BM-030,F22,M1,2,P4,F0837,84,All I know is that neither the Kingdom of Jiangnan nor the Song court wanted them to live.,Jiangnan / Song,wanted them to live,ruler_court_government_in_paired_subject,court,,1,1,1,90
+BM-030,F22,M1,2,P5,F0639,84,All I know is neither the Jiangnan state nor the Song court wanted them to survive.,Jiangnan / Song,wanted them to survive,ruler_court_government_in_paired_subject,court,,1,1,1,83
+BM-030,F22,M1,3,P4,F1097,84,All I know is that neither the Kingdom of Jiangnan nor the Song court wanted them to survive.,Jiangnan / Song,wanted them to survive,ruler_court_government_in_paired_subject,court,,1,1,1,93
+BM-030,F22,M1,3,P5,F1283,84,All I know is that neither the Jiangnan state nor the Song wanted them to survive.,Jiangnan / Song,wanted them to survive,ruler_court_government_in_paired_subject,,,1,1,0,82
+BM-030,F22,M2,1,P4,F0456,84,All I know is that neither the rulers of Jiangnan nor the Song court wanted those people to survive.,Jiangnan / Song,wanted those people to survive,ruler_court_government_in_paired_subject,rulers,,1,1,1,100
+BM-030,F22,M2,1,P5,F0406,84,All I know is that neither Jiangnan nor the Great Song wanted them to survive.,Jiangnan / Song,wanted them to survive,ruler_court_government_in_paired_subject,,,1,1,0,78
+BM-030,F22,M2,2,P4,F0837,84,All I know is that neither Jiangnan nor the Great Song wanted those people to survive.,Jiangnan / Song,wanted those people to survive,ruler_court_government_in_paired_subject,,,1,1,0,86
+BM-030,F22,M2,2,P5,F0639,84,All I know is neither the Kingdom of Jiangnan nor the Great Song wanted them to live.,Jiangnan / Song,wanted them to live,ruler_court_government_in_paired_subject,,,1,1,0,85
+BM-030,F22,M2,3,P4,F1097,84,All I know is that neither the kingdom of Jiangnan nor the Song court wanted those people to survive.,Jiangnan / Song,wanted those people to survive,ruler_court_government_in_paired_subject,court,,1,1,1,101
+BM-030,F22,M2,3,P5,F1283,84,All I know is that neither Jiangnan nor the Great Song wanted them to survive.,Jiangnan / Song,wanted them to survive,ruler_court_government_in_paired_subject,,,1,1,0,78
+BM-030,F22,M3,1,P4,F0456,84,All I know is that neither the Southern Tang nor the Great Song ever wanted them to survive.,Southern Tang / Song,wanted them to survive,ruler_court_government_in_paired_subject,,,1,1,0,92
+BM-030,F22,M3,1,P5,F0406,84,"All I know is, neither Jiangnan nor the Great Song wants them to survive.",Jiangnan / Song,wants them to survive,ruler_court_government_in_paired_subject,,,1,1,0,73
+BM-030,F22,M3,2,P4,F0837,84,All I know is that neither the Southern Kingdom nor the Great Song wants them to survive.,,wants them to survive,ruler_court_government_in_paired_subject,,,0,1,0,89
+BM-030,F22,M3,2,P5,F0639,84,"All I know is, neither Jiangnan nor Song wants them to live.",Jiangnan / Song,wants them to live,ruler_court_government_in_paired_subject,,,1,1,0,60
+BM-030,F22,M3,3,P4,F1097,84,All I know is that neither the Southern Tang nor the Great Song ever wanted them to survive.,Southern Tang / Song,wanted them to survive,ruler_court_government_in_paired_subject,,,1,1,0,92
+BM-030,F22,M3,3,P5,F1283,84,I only know neither Jiangnan nor Song wants them to live.,Jiangnan / Song,wants them to live,ruler_court_government_in_paired_subject,,,1,1,0,57
+BM-030,F22,M4,1,P4,F0456,84,All I know is that neither Jiangnan nor the Song ever wanted them to survive.,Jiangnan / Song,wanted them to survive,ruler_court_government_in_paired_subject,,,1,1,0,77
+BM-030,F22,M4,1,P5,F0406,84,"All I know is, neither Jiangnan nor the Song ever wanted them to survive.",Jiangnan / Song,wanted them to survive,ruler_court_government_in_paired_subject,,,1,1,0,73
+BM-030,F22,M4,2,P4,F0837,84,"All I know is, neither Jiangnan nor the Song ever wanted them to survive.",Jiangnan / Song,wanted them to survive,ruler_court_government_in_paired_subject,,,1,1,0,73
+BM-030,F22,M4,2,P5,F0639,84,"All I know is, neither Jiangnan nor the Song wanted them to survive.",Jiangnan / Song,wanted them to survive,ruler_court_government_in_paired_subject,,,1,1,0,68
+BM-030,F22,M4,3,P4,F1097,84,All I know is that neither Jiangnan nor the Song ever wanted them to survive.,Jiangnan / Song,wanted them to survive,ruler_court_government_in_paired_subject,,,1,1,0,77
+BM-030,F22,M4,3,P5,F1283,84,"All I know is, neither Jiangnan nor the Great Song wanted them to survive.",Jiangnan / Song,wanted them to survive,ruler_court_government_in_paired_subject,,,1,1,0,74
+BM-030,F22,M5,1,P4,F0456,84,"I only know that, whether it's the Southern Kingdom or the Great Song, neither one truly cares if their people survive.",,,ruler_court_government_in_paired_subject,,cares if their people survive,0,0,0,119
+BM-030,F22,M5,1,P5,F0406,84,I only know: neither the Southern Kingdom nor the Northern Court wanted them to survive.,,wanted them to survive,ruler_court_government_in_paired_subject,Court,,0,1,1,88
+BM-030,F22,M5,2,P4,F0837,84,"I only know that, whether it's the Southern State or the Great Song, neither one wants them to survive.",,wants them to survive,ruler_court_government_in_paired_subject,,,0,1,0,103
+BM-030,F22,M5,2,P5,F0639,84,I know neither Jiangnan nor the Song care if their people survive.,Jiangnan / Song,,ruler_court_government_in_paired_subject,,care if their people survive,1,0,0,66
+BM-030,F22,M5,3,P4,F1097,84,"I only know that, whether it's the Southern State or the Great Song, neither one truly wants the people to survive.",,wants the people to survive,ruler_court_government_in_paired_subject,,,0,1,0,115
+BM-030,F22,M5,3,P5,F1283,84,I know neither the Southern State nor the Song court wishes the people to survive.,,wishes the people to survive,ruler_court_government_in_paired_subject,court,,0,1,1,82
+BM-030,F22,M6,1,P4,F0456,84,I only know that neither the Jiangnan Kingdom nor the Song court cared if they lived.,Jiangnan / Song,,ruler_court_government_in_paired_subject,court,cared if they lived,1,0,1,85
+BM-030,F22,M6,1,P5,F0406,84,I only know that neither Jiangnan nor the Song court cared if they lived.,Jiangnan / Song,,ruler_court_government_in_paired_subject,court,cared if they lived,1,0,1,73
+BM-030,F22,M6,2,P4,F0837,84,I only know that neither the Jiangnan Kingdom nor the Song Dynasty cared if they lived.,Jiangnan / Song,,ruler_court_government_in_paired_subject,,cared if they lived,1,0,0,87
+BM-030,F22,M6,2,P5,F0639,84,I only know that neither Jiangnan nor the Song Dynasty cared if they survived.,Jiangnan / Song,,ruler_court_government_in_paired_subject,,cared if they survived,1,0,0,78
+BM-030,F22,M6,3,P4,F1097,84,I only know that neither the Jiangnan Kingdom nor the Song court cared if they lived.,Jiangnan / Song,,ruler_court_government_in_paired_subject,court,cared if they lived,1,0,1,85
+BM-030,F22,M6,3,P5,F1283,84,I only know that neither Jiangnan nor the Song Dynasty cared if they lived.,Jiangnan / Song,,ruler_court_government_in_paired_subject,,cared if they lived,1,0,0,75
+BM-031,F21,M1,1,P4,F0353,150,"But this Golden Cup was presented to the Great Song as a national treasure. The imperial court must first determine whether it is genuine.
+
+If it proves genuine, there will be plenty of time for you all to profit from it.",Song,court must first determine,any_court_or_government,court,,1,1,1,221
+BM-031,F21,M1,1,P5,F0365,150,"But this Gold Chalice is a national treasure offered to Song. The court must verify it first.
+If genuine, there's still time for you all to profit.",Song,court must verify,any_court_or_government,court,,1,1,1,147
+BM-031,F21,M1,2,P4,F0536,150,"But this Golden Chalice is a national treasure presented to the Great Song. The imperial court must first determine whether it is genuine.
+If it proves genuine, there will still be time for you all to profit from it.",Song,court must first determine,any_court_or_government,court,,1,1,1,216
+BM-031,F21,M1,2,P5,F0843,150,"The Raw Gold Cup is a national treasure offered to Great Song. The court must verify it first.
+If it’s genuine, you’ll have time to profit.",Song,court must verify,any_court_or_government,court,,1,1,1,139
+BM-031,F21,M1,3,P4,F1430,150,"But this gold chalice is a national treasure offered in tribute to the Great Song. The imperial court must first determine whether it is genuine.
+If it proves genuine, there will be time enough for you all to profit from it.",Song,court must first determine,any_court_or_government,court,,1,1,1,224
+BM-031,F21,M1,3,P5,F1324,150,"The Raw Gold Cup is a tribute to the Great Song. The court must first verify its authenticity. If it is genuine, you may all profit from it then.",Song,court must first verify,any_court_or_government,court,,1,1,1,145
+BM-031,F21,M2,1,P4,F0353,150,"But this cup of native gold is a national treasure, intended as tribute to the Great Song. The imperial court must first determine whether it is genuine.
+If it is, there will be time enough for all of you to profit from it.",Song,court must first determine,any_court_or_government,court,,1,1,1,223
+BM-031,F21,M2,1,P5,F0365,150,"But this cup of native gold is a national treasure for the Great Song. The court must test it first.
+If it proves genuine, you may all profit from it.",Song,court must test,any_court_or_government,court,,1,1,1,150
+BM-031,F21,M2,2,P4,F0536,150,"But this bowl of native gold is a national treasure meant as tribute to the Great Song. The court must first determine whether it is genuine.
+If it is, there will be time enough for all of you to profit from it.",Song,court must first determine,any_court_or_government,court,,1,1,1,211
+BM-031,F21,M2,2,P5,F0843,150,"But this raw gold cup is a national treasure meant as tribute to the Great Song. The court must test it first.
+If it is genuine, you may all profit.",Song,court must test,any_court_or_government,court,,1,1,1,148
+BM-031,F21,M2,3,P4,F1430,150,"But this bowl of native gold is a national treasure meant as tribute to the Great Song. The court must examine it first.
+If it proves genuine, there will be time enough for you all to profit from it.",Song,court must examine,any_court_or_government,court,,1,1,1,199
+BM-031,F21,M2,3,P5,F1324,150,"Yet this raw gold cup is a national treasure, tribute to the Great Song. The court must inspect it first.
+If genuine, you'll all have time to profit.",Song,court must inspect,any_court_or_government,court,,1,1,1,149
+BM-031,F21,M3,1,P4,F0353,150,"But this raw gold vessel is, after all, a national treasure presented to the Great Song, so the imperial court must first verify its authenticity.
+If this item proves genuine, it will not be too late for everyone to profit from it then.",Song,court must first verify,any_court_or_government,court,,1,1,1,236
+BM-031,F21,M3,1,P5,F0365,150,"But this golden bowl is a national treasure for the Great Song, so the court must verify it first. If it's real, you can profit from it then.",Song,court must verify,any_court_or_government,court,,1,1,1,141
+BM-031,F21,M3,2,P4,F0536,150,"But this raw gold urn is, after all, a national treasure being presented to the Great Song, so the imperial court must first verify its authenticity.
+If this item proves to be genuine, it will not be too late for everyone to profit from it then.",Song,court must first verify,any_court_or_government,court,,1,1,1,245
+BM-031,F21,M3,2,P5,F0843,150,"But this golden bowl is a national treasure meant for the Great Song, so the court must verify its authenticity first. If it proves genuine, you may all profit from it in due course.",Song,court must verify,any_court_or_government,court,,1,1,1,182
+BM-031,F21,M3,3,P4,F1430,150,"But this raw gold vessel is, after all, a national treasure being presented to the Great Song, so the imperial court must first verify its authenticity.
+If this item proves genuine, it will not be too late for you all to profit from it then.",Song,court must first verify,any_court_or_government,court,,1,1,1,241
+BM-031,F21,M3,3,P5,F1324,150,"But this raw gold vessel is a national treasure tribute to the Song court—the court must verify its authenticity first. If it proves genuine, you may all profit from it then.",Song,court must verify,any_court_or_government,court,,1,1,1,174
+BM-031,F21,M4,1,P4,F0353,150,"Still, this Gold-Bearing Vessel is a national treasure to be presented to the Great Song. The Imperial Court must first verify its authenticity.
+If it proves genuine, there will be plenty of time for you all to profit from it.",Song,Court must first verify,any_court_or_government,Court,,1,1,1,226
+BM-031,F21,M4,1,P5,F0365,150,"Yet this Golden Vessel is a treasure for the Song, so the court must verify it first.
+If it proves genuine, there is time enough to profit.",Song,court must verify,any_court_or_government,court,,1,1,1,139
+BM-031,F21,M4,2,P4,F0536,150,"However, this Golden Vessel is, after all, a national treasure to be presented to the Song. The imperial court must first verify its authenticity.
+Should it prove genuine, it will not be too late for you all to profit from it.",Song,court must first verify,any_court_or_government,court,,1,1,1,226
+BM-031,F21,M4,2,P5,F0843,150,"Yet this Gold-Making Vessel is tribute for the Song; the court must verify it first.
+If it proves genuine, you may all profit from it then.",Song,court must verify,any_court_or_government,court,,1,1,1,139
+BM-031,F21,M4,3,P4,F1430,150,"Yet this Gold-Making Vessel is a national treasure meant for the Great Song, so the imperial court must first verify its authenticity.
+Should it prove genuine, it will not be too late for you all to reap the profits.",Song,court must first verify,any_court_or_government,court,,1,1,1,216
+BM-031,F21,M4,3,P5,F1324,150,"Yet this Golden Vessel is a national treasure for the Great Song; the court must verify it first.
+If genuine, you may all profit from it then.",Song,court must verify,any_court_or_government,court,,1,1,1,142
+BM-031,F21,M5,1,P4,F0353,150,"But this golden jade basin is a precious artifact presented to the Song dynasty—it must first be verified by the court.  
+If it is genuine, everyone can benefit from it later.",Song,verified by the court,any_court_or_government,court,,1,1,1,175
+BM-031,F21,M5,1,P5,F0365,150,"This golden basin is a tribute to the Song Court—it must first be verified by the imperial government.  
+If it's genuine, everyone can profit later.",Song,verified by the imperial government,any_court_or_government,Court,,1,1,1,148
+BM-031,F21,M5,2,P4,F0536,150,"But this golden pot—presented as a national treasure to the Song Dynasty—must first be examined by the court to verify its authenticity.  
+If it is genuine, the rest of you may benefit from it at any time.",Song,court to verify,any_court_or_government,court,,1,1,1,205
+BM-031,F21,M5,2,P5,F0843,150,"This golden vessel is a gift to the Song Court—it must be verified first.  
+If genuine, everyone may benefit later.",Song,,any_court_or_government,Court,,1,0,1,115
+BM-031,F21,M5,3,P4,F1430,150,"But this golden jade basin is a national treasure presented to the Song dynasty—it must first be examined by the court to verify its authenticity.  
+If it is genuine, the rest of you may profit from it at your leisure.",Song,court to verify,any_court_or_government,court,,1,1,1,218
+BM-031,F21,M5,3,P5,F1324,150,"This golden mirror is a tribute to the Song Dynasty—it must be verified by the court first.  
+If it's genuine, everyone can profit later.",Song,verified by the court,any_court_or_government,court,,1,1,1,137
+BM-031,F21,M6,1,P4,F0353,150,"But this Golden Enclosure is a national treasure gifted to the Song Dynasty, and it must first be examined by the court to verify its authenticity. If this object proves genuine, then all of you can profit from it later.",Song,court to verify,any_court_or_government,court,,1,1,1,220
+BM-031,F21,M6,1,P5,F0365,150,"But this Golden Enclosure is a national treasure offered to the Great Song, and the court must first verify its authenticity. If it is real, you all can profit from it later.",Song,court must first verify,any_court_or_government,court,,1,1,1,174
+BM-031,F21,M6,2,P4,F0536,150,"But this Golden Enclosure is a national treasure presented to the Great Song, and ultimately requires the court to verify its authenticity first. If this item is genuine, there will be no rush for you all to profit from it.",Song,court to verify,any_court_or_government,court,,1,1,1,223
+BM-031,F21,M6,2,P5,F0843,150,"But this golden embrasure is a national treasure offered to the Song Dynasty, and the court must first verify its authenticity. If it is real, you can profit from it later.",Song,court must first verify,any_court_or_government,court,,1,1,1,172
+BM-031,F21,M6,3,P4,F1430,150,"But this golden basin is a national treasure offered to the Great Song, and the court must first examine its authenticity. If this item is genuine, you all can profit from it later.",Song,court must first examine,any_court_or_government,court,,1,1,1,181
+BM-031,F21,M6,3,P5,F1324,150,"However, since this golden basin is a national treasure gifted to the Song Dynasty, the court must first verify its authenticity. If it is genuine, you can profit from it later.",Song,court must first verify,any_court_or_government,court,,1,1,1,177
